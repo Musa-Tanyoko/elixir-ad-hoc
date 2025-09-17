@@ -1,0 +1,45 @@
+{
+  "name": "hytel-elixir",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@8.15.0",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=8.15.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "turbo run build",
+    "build:watch": "turbo run build:watch",
+    "test": "turbo run test",
+    "test:watch": "turbo run test:watch",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "e2e": "turbo run e2e",
+    "emulators:start": "firebase emulators:start --import=./seed-data --export-on-exit=./seed-data",
+    "emulators:seed": "cd packages/seeding && pnpm seed",
+    "clean": "turbo run clean",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,md,json}\""
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.1.15",
+    "@tanstack/react-query": "^4.40.1",
+    "@trpc/client": "^10.45.1",
+    "@trpc/react-query": "^10.45.1",
+    "@trpc/server": "^10.45.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "firebase-tools": "^14.16.0",
+    "framer-motion": "^12.23.12",
+    "lucide-react": "^0.539.0",
+    "pnpm": "^10.16.1",
+    "tailwind-merge": "^3.3.1"
+  },
+  "devDependencies": {
+    "@turbo/gen": "^1.12.4",
+    "prettier": "^3.1.1",
+    "turbo": "^1.12.4",
+    "vitest": "^3.2.4"
+  }
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Notification System Demo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+    <div class="max-w-7xl mx-auto px-4 py-12">
+        <div class="bg-white rounded-xl shadow-lg p-8">
+            <h1 class="text-3xl font-bold text-gray-900 mb-8">Email Notification System</h1>
+
+            <!-- Navigation -->
+            <div class="flex gap-4 mb-8">
+                <a href="/demos/email/editor" class="px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600">Template Editor</a>
+                <a href="/demos/email/schedule" class="px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600">Schedule Manager</a>
+                <a href="/demos/email/tracking" class="px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600">Tracking Dashboard</a>
+                <a href="/demos/email/analytics" class="px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600">Analytics</a>
+            </div>
+
+            <!-- Demo Content -->
+            <div class="space-y-8">
+                <!-- Template Preview -->
+                <div class="border border-gray-200 rounded-lg p-6">
+                    <h2 class="text-xl font-semibold mb-4">Welcome Email Template</h2>
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <div class="space-y-4">
+                            <div>
+                                <p class="text-gray-600">Subject:</p>
+                                <p class="font-medium">Welcome to Our Platform!</p>
+                            </div>
+                            <div>
+                                <p class="text-gray-600">Body:</p>
+                                <div class="mt-2 space-y-2">
+                                    <p>Dear {user.name},</p>
+                                    <p>Welcome to our platform! We're excited to have you on board.</p>
+                                    <p>Here are some quick links to get you started:</p>
+                                    <ul class="list-disc pl-5">
+                                        <li>Complete your profile</li>
+                                        <li>Explore features</li>
+                                        <li>Read documentation</li>
+                                    </ul>
+                                    <p>Best regards,<br>The Team</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analytics Preview -->
+                <div class="border border-gray-200 rounded-lg p-6">
+                    <h2 class="text-xl font-semibold mb-4">Delivery Analytics</h2>
+                    <div class="grid grid-cols-3 gap-4">
+                        <div class="bg-green-50 p-4 rounded-lg">
+                            <p class="text-sm text-green-600">Delivered</p>
+                            <p class="text-2xl font-bold text-green-700">98.5%</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <p class="text-sm text-blue-600">Open Rate</p>
+                            <p class="text-2xl font-bold text-blue-700">45.2%</p>
+                        </div>
+                        <div class="bg-purple-50 p-4 rounded-lg">
+                            <p class="text-sm text-purple-600">Click Rate</p>
+                            <p class="text-2xl font-bold text-purple-700">12.8%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Schedule Preview -->
+                <div class="border border-gray-200 rounded-lg p-6">
+                    <h2 class="text-xl font-semibold mb-4">Scheduled Emails</h2>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <div>
+                                <p class="font-medium">Welcome Email</p>
+                                <p class="text-sm text-gray-500">Trigger: User Registration</p>
+                            </div>
+                            <div class="text-sm text-gray-600">
+                                Delay: Immediate
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <div>
+                                <p class="font-medium">Weekly Newsletter</p>
+                                <p class="text-sm text-gray-500">Next Send: Monday, 9:00 AM</p>
+                            </div>
+                            <div class="text-sm text-gray-600">
+                                Recurring: Weekly
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hytel Elixir</title>
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom Fonts - Font files available but not loaded -->
+    <style>
+      /* Lastica font from fonts.com - TO BE REPLACED WITH ACTUAL FONTS.COM CSS */
+      @font-face {
+        font-family: "Lastica";
+        src: url("/fonts/Lastica-Regular.woff2") format("woff2"),
+          url("/fonts/Lastica-Regular.woff") format("woff");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Lastica";
+        src: url("/fonts/Lastica-Medium.woff2") format("woff2"),
+          url("/fonts/Lastica-Medium.woff") format("woff");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      /* Neo Tech font from DaFont - TO BE REPLACED WITH ACTUAL FONT FILES */
+      @font-face {
+        font-family: "Neo Tech";
+        src: url("/fonts/NeoTech-Regular.woff2") format("woff2"),
+          url("/fonts/NeoTech-Regular.woff") format("woff");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      /* Font utility classes with proper fallbacks */
+      .font-lastica {
+        font-family: "Lastica", "Inter", -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, sans-serif;
+      }
+
+      .font-neo-tech {
+        font-family: "Neo Tech", "Inter", "Courier New", monospace;
+      }
+
+      .font-arimo {
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

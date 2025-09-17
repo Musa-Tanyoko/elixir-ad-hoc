@@ -1,0 +1,5 @@
+<svg width="800" height="450" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#F3F4F6"/>
+  <rect x="200" y="100" width="400" height="250" rx="8" fill="white" stroke="#E5E7EB"/>
+  <text x="400" y="225" font-family="system-ui" font-size="16" fill="#6B7280" text-anchor="middle">Authentication Flow Preview</text>
+</svg> 

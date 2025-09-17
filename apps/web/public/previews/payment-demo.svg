@@ -1,0 +1,9 @@
+<svg width="800" height="450" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#F3F4F6"/>
+  <rect x="250" y="100" width="300" height="250" rx="8" fill="white" stroke="#E5E7EB"/>
+  <rect x="270" y="120" width="260" height="40" rx="4" fill="#F3F4F6"/>
+  <rect x="270" y="180" width="120" height="40" rx="4" fill="#F3F4F6"/>
+  <rect x="410" y="180" width="120" height="40" rx="4" fill="#F3F4F6"/>
+  <rect x="270" y="240" width="260" height="40" rx="4" fill="#0EA5E9"/>
+  <text x="400" y="225" font-family="system-ui" font-size="16" fill="#6B7280" text-anchor="middle">Payment Form Preview</text>
+</svg> 
