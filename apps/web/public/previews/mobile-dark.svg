@@ -1,0 +1,11 @@
+<svg width="800" height="450" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#1F2937"/>
+  <rect x="300" y="50" width="200" height="350" rx="20" fill="#111827" stroke="#374151"/>
+  <rect x="320" y="70" width="160" height="30" rx="4" fill="#374151"/>
+  <rect x="320" y="120" width="160" height="80" rx="4" fill="#374151"/>
+  <rect x="320" y="220" width="75" height="75" rx="4" fill="#374151"/>
+  <rect x="405" y="220" width="75" height="75" rx="4" fill="#374151"/>
+  <rect x="320" y="305" width="75" height="75" rx="4" fill="#374151"/>
+  <rect x="405" y="305" width="75" height="75" rx="4" fill="#374151"/>
+  <text x="400" y="225" font-family="system-ui" font-size="16" fill="#9CA3AF" text-anchor="middle">Dark Mode Screen</text>
+</svg> 

@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Run tests for all packages except web (which has memory issues)
+pnpm run test --filter=@hytel/shared
+pnpm run test --filter=@hytel/functions  
+pnpm run test --filter=@hytel/ui-core
+pnpm run test --filter=@hytel/seeding

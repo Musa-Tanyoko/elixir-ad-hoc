@@ -1,0 +1,34 @@
+# Source files (we'll bundle these)
+src/
+tsconfig.json
+tsconfig.dev.json
+vitest.config.ts
+
+# Development dependencies
+node_modules/
+*.log
+coverage/
+
+# TypeScript output (we use esbuild instead)
+lib/
+
+# Test files
+**/*.test.ts
+**/*.test.js
+**/*.spec.ts
+**/*.spec.js
+
+# Development scripts
+scripts/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
